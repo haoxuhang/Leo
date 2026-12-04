@@ -1,48 +1,122 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leo | Self Introduction</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Leo · 人工智能 / 前端</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
-    <header class="page-header">
-        <h1>Leo</h1>
-        <p>AI Major · Civil Aviation University of China</p>
-    </header>
-
-    <section class="card">
-        <h2>About Me</h2>
-        <p>I am a sophomore student majoring in Artificial Intelligence at Civil Aviation University of China. My personality is calm, composed, cheerful and generous. I am good at writing code with C++. My career goal is to work in central-state-owned enterprises.</p>
-    </section>
-
-    <section class="card">
-        <h2>Hobbies & Sports</h2>
-        <ul>
-            <li>Long-distance running: I train on evenings and weekends, my idol is Suguru Osako.</li>
-            <li>Swimming: I go swimming only on weekends.</li>
-            <li>Cycling: I ride bikes on weekends, my idol is Tadej Pogačar.</li>
-        </ul>
-    </section>
-
-    <section class="card">
-        <h2>Games</h2>
-        <ul>
-            <li>Delta Force</li>
-            <li>Golden Shovel Fight</li>
-        </ul>
-    </section>
-
-    <section class="card">
-        <h2>Links</h2>
-        <p><a href="https://www.cauc.edu.cn/" target="_blank">Civil Aviation University of China Official Website</a></p>
-    </section>
-
-    <footer class="page-footer">
-        <p>© 2026 Leo</p>
-    </footer>
+<div class="wrap">
+<!-- 顶部导航 -->
+<header>
+<div class="logo">Leo <b>/ PORTFOLIO</b></div>
+<nav>
+<ul>
+<li><a href="#about">关于</a></li>
+<li><a href="#sport">运动</a></li>
+<li><a href="#play">娱乐</a></li>
+<li><a href="#contact">联系</a></li>
+</ul>
+</nav>
+</header>
+<!-- 首屏：姓名 + 一句话简介 -->
+<div class="hero">
+<div class="txt">
+<p class="eyebrow">CAUC · ARTIFICIAL INTELLIGENCE · SOPHOMORE</p>
+<h1>Leo</h1>
+<p class="lead">中国民航大学人工智能专业大二学生。用 C++ 写代码，也写前端页面；目标是把技术练硬，毕业进民航系统的央国企。</p>
+<div class="quick">
+<span>人工智能</span><span>C++</span><span>HTML / CSS</span><span>目标：央国企</span>
+</div>
+<a class="btn" href="#about">开始了解 ↓</a>
+</div>
+<div class="code">
+<div class="bar"><i></i><i></i><i></i><em>profile.cpp</em></div>
+<pre><span class="cm">// 一句话的自己</span>
+<span class="kw">struct</span> <span class="fn">Profile</span> {
+  <span class="kw">const char</span>* name   = <span class="str">"Leo"</span>;
+  <span class="kw">const char</span>* school = <span class="str">"中国民航大学"</span>;
+  <span class="kw">const char</span>* major  = <span class="str">"人工智能"</span>;
+  <span class="kw">int</span>         grade  = 2;
+  <span class="kw">bool</span>        calm   = <span class="kw">true</span>;   <span class="cm">// 冷静、沉着</span>
+  <span class="kw">bool</span>        sunny  = <span class="kw">true</span>;   <span class="cm">// 开朗、大方</span>
+};</pre>
+</div>
+</div>
+<!-- 关于我 -->
+<section id="about">
+<div class="sec-head"><span>01 / ABOUT</span><h2>关于我</h2></div>
+<div class="two">
+<div class="card">
+<p>我读人工智能，课程里跟数学和模型打交道：线性代数、概率统计、数据结构与算法。写代码习惯先把原理吃透，再一行行调到顺手，比起「能跑」，更在意「为什么这样跑」。</p>
+<p>空下来喜欢动手做页面，前端兴趣小组里做过排版和交互。性格上偏冷静、沉着，做事不急；和人相处开朗、大方，喜欢把事情摊开说清楚。</p>
+</div>
+<div>
+<ul class="info">
+<li><b>学校：</b>中国民航大学</li>
+<li><b>专业：</b>人工智能</li>
+<li><b>年级：</b>大二</li>
+<li><b>目标：</b>央国企</li>
+<li><b>性格：</b>冷静 · 沉着 · 开朗 · 大方</li>
+<li><b>手里工具：</b>C++ / HTML / CSS</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 正在做的事 -->
+<section>
+<div class="sec-head"><span>02 / NOW</span><h2>正在做的事</h2></div>
+<ol class="doing">
+<li><div><h3>把专业基础打厚</h3><p>数学、数据结构与算法是每天的必修，题目用 C++ 写，一遍遍改到边界都照顾到。</p></div></li>
+<li><div><h3>动手写页面</h3><p>前端兴趣小组里做排版与交互，把语义化标签、Flexbox、响应式一件事一件事做熟。</p></div></li>
+<li><div><h3>对准央国企</h3><p>研究民航系统单位的招聘要求，关注校招流程与技术栈，把要学的方向提前排好。</p></div></li>
+</ol>
+</section>
+<!-- 运动：一笔带过 -->
+<section id="sport">
+<div class="sec-head"><span>03 / SPORT</span><h2>运动</h2></div>
+<p>脑子转太久会钝，我把体力和代码一样日常维护。</p>
+<div class="hobbies">
+<div class="hobby">
+<img src="assets/run1.jpg" alt="城市夜跑">
+<div class="cap"><em>RUN</em><h3>跑步</h3><p>晚上和周末做长距离训练，偶像是大迫杰。</p></div>
+</div>
+<div class="hobby">
+<img src="assets/swim1.jpg" alt="泳池自由泳">
+<div class="cap"><em>SWIM</em><h3>游泳</h3><p>只在周末去，游完一趟脑子会静下来。</p></div>
+</div>
+<div class="hobby">
+<img src="assets/poga1.jpg" alt="公路骑行">
+<div class="cap"><em>RIDE</em><h3>骑行</h3><p>只在周末出门，偶像是波加查。</p></div>
+</div>
+</div>
+</section>
+<!-- 游戏娱乐 -->
+<section id="play">
+<div class="sec-head"><span>04 / PLAY</span><h2>游戏娱乐</h2></div>
+<p>不写代码的时候，基本就耗在这两款上。</p>
+<ul class="tags">
+<li>三角洲</li><li>金铲铲之战</li>
+</ul>
+</section>
+<!-- 技能 -->
+<section>
+<div class="sec-head"><span>05 / SKILLS</span><h2>技能</h2></div>
+<ul class="tags">
+<li>C++</li><li>数据结构与算法</li><li>面向对象编程</li>
+<li>HTML</li><li>CSS / Flexbox</li><li>Git 基础</li><li>线性代数</li><li>概率统计</li>
+</ul>
+</section>
+<!-- 联系 -->
+<section id="contact">
+<div class="sec-head"><span>06 / CONTACT</span><h2>找到我</h2></div>
+<p>校内同学可以直接找我要联系方式，校外可以先看学校官网。</p>
+<p class="links">
+<a href="https://www.cauc.edu.cn" target="_blank">中国民航大学官网</a>
+</p>
+</section>
+<footer><span>© 2026 Leo</span><span>HTML + CSS · 无框架</span></footer>
 </div>
 </body>
 </html>
